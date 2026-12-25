@@ -2,7 +2,9 @@
 
 Trilingual interactive developer portfolio available in Russian, English, and Turkmen, with browser-persisted language selection.
 
-**Live Demo:** [dowletmyrat.web.app](https://dowletmyrat.web.app/)
+[Open the live portfolio](https://dowletmyrat.web.app/)
+
+![Futuristic helmet from the portfolio’s opening scene](assets/cinema/visor.webp)
 
 ## Interactive Features
 
