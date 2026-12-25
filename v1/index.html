@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#050608">
+  <meta name="description" content="Dowletmyrat Durdymyradow — разработчик и автор TÄZETECH. Мои проекты — игра SERRA, сервис Baraka и видео о технологиях на туркменском языке.">
+  <title>Dowletmyrat Durdymyradow — Creative Developer</title>
+  <link rel="icon" href="./assets/dd.svg" type="image/svg+xml">
+  <link rel="preload" href="./assets/scene/earth.webp" as="image">
+  <link rel="preload" href="./assets/scene/pilot.webp" as="image">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./portfolio.js" defer></script>
+  <script src="./orbit.js" defer></script>
+</head>
+<body>
+  <svg class="icons" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17M13 4.5l7.5 7.5-7.5 7.5"/></symbol>
+    <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+    <symbol id="orbit" viewBox="0 0 28 28"><circle cx="14" cy="14" r="9"/><path d="M5.2 12.5C-5 23 6.7 22 16 17s15-13 4.3-10"/><circle cx="22" cy="13" r="2.3" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.11.8-.25.8-.56v-2.16c-3.23.7-3.91-1.38-3.91-1.38-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.16.08 1.78 1.2 1.78 1.2 1.04 1.77 2.72 1.26 3.38.96.1-.75.4-1.26.73-1.55-2.58-.29-5.3-1.29-5.3-5.74 0-1.27.46-2.3 1.2-3.11-.12-.3-.52-1.48.12-3.07 0 0 .98-.31 3.2 1.19a11.1 11.1 0 0 1 5.8 0c2.21-1.5 3.2-1.19 3.2-1.19.64 1.59.24 2.77.12 3.07.75.81 1.2 1.84 1.2 3.11 0 4.47-2.72 5.44-5.31 5.73.43.36.8 1.07.8 2.15v3.2c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></symbol>
+  </svg>
+  <header id="header">
+    <div class="wrap topbar">
+      <a href="#home" class="brand" aria-label="Dowletmyrat Durdymyradow"><img src="./assets/dd.svg" width="64" height="36" alt="DD."></a>
+      <nav id="nav" data-label="navigation" aria-label="Навигация">
+        <a href="#home" data-i="home" aria-current="location">Главная</a>
+        <a href="#projects" data-i="projects">Проекты</a>
+        <a href="#about" data-i="about">Обо мне</a>
+      </nav>
+      <div class="actions">
+        <div class="language">
+          <button lang="ru" data-lang="ru" aria-pressed="true" aria-label="Русский">RU</button>
+          <span>/</span>
+          <button lang="en" data-lang="en" aria-pressed="false" aria-label="English">EN</button>
+        </div>
+        <a class="social" href="https://github.com/DowletmyratDurdymyradow" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg class="icon"><use href="#github"/></svg><span>GitHub</span><svg class="icon"><use href="#out"/></svg>
+        </a>
+        <button id="menu" data-label="menu" aria-label="Меню" aria-controls="nav" aria-expanded="false"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section id="home" class="hero">
+      <div id="space" aria-hidden="true">
+        <div id="skies">
+          <img src="./assets/scene/earth.webp" fetchpriority="high" alt="" class="active">
+          <img data-src="./assets/scene/saturn.webp" alt="">
+          <img data-src="./assets/scene/deep.webp" alt="">
+        </div>
+        <canvas id="stars"></canvas>
+        <div class="shade"></div>
+        <canvas id="cable"></canvas>
+        <div id="pilot"><img alt="" draggable="false" fetchpriority="high" src="./assets/scene/pilot.webp"></div>
+        <canvas id="fx"></canvas>
+      </div>
+      <div class="wrap intro">
+        <div class="copy">
+          <div class="eyebrow" lang="en">Creative developer</div>
+          <h1><span>Dowletmyrat</span> <span>Durdymyradow<span>.</span></span></h1>
+          <p><span data-i="line1">Создаю веб-сервисы и игры.</span><br><span data-i="line2">Рассказываю о технологиях на туркменском.</span></p>
+          <div class="calls">
+            <a class="primary" href="#projects"><span data-i="work">Мои проекты</span><svg class="icon down"><use href="#arrow"/></svg></a>
+            <button id="fly" class="flight"><svg class="icon"><use href="#orbit"/></svg><span data-i="flight">Режим полёта</span></button>
+          </div>
+        </div>
+      </div>
+      <div class="wrap dock">
+        <a href="#projects" class="scroll"><span class="mouse"></span><span data-i="scroll">Листай вниз</span></a>
+        <div class="places">
+          <div class="place" aria-live="polite"><span class="counter"><b id="number">01</b> / 03</span><span id="place">Орбита Земли</span></div>
+          <div class="arrows">
+            <button id="prev" class="circle" aria-label="Предыдущая сцена" data-label="prev"><svg class="icon back"><use href="#arrow"/></svg></button>
+            <button id="next" class="circle" aria-label="Следующая сцена" data-label="next"><svg class="icon"><use href="#arrow"/></svg></button>
+          </div>
+        </div>
+      </div>
+      <div class="flight-ui" hidden role="dialog" aria-modal="true" aria-labelledby="mode">
+        <div class="hud wrap">
+          <div><div id="mode" class="eyebrow" data-i="flight">Режим полёта</div><div id="sector"></div></div>
+          <div class="arrows"><span id="timer" aria-hidden="true"></span><button class="circle" id="leave" aria-label="Выход" data-label="exit"><svg class="icon"><use href="#close"/></svg></button></div>
+        </div>
+        <div class="mission">
+          <div class="beacons" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+          <span id="how" data-i="how">Собирай звёзды мышью, пальцем или стрелками</span>
+          <output id="score" class="sr-only"></output>
+        </div>
+        <div class="success" hidden>
+          <div class="eyebrow" data-i="complete">Полёт завершён</div>
+          <h2 data-i="collected">15 звёзд из 15</h2>
+          <p id="time"></p>
+          <div class="calls">
+            <button class="primary" data-i="again" id="again">Ещё раз</button>
+            <a class="flight" data-i="projects" id="landing" href="#projects">Проекты</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="projects" class="wrap chapter">
+      <h2><span data-i="projects">Проекты</span><sup>03</sup></h2>
+      <div id="works">
+        <button class="project" data-project="serra" aria-haspopup="dialog">
+          <span class="poster"><img src="./assets/work/serra.webp" loading="lazy" alt=""></span>
+          <span class="meta"><strong>SERRA</strong><span data-i="serra">Игра в браузере</span><span class="circle"><svg class="icon"><use href="#out"/></svg></span></span>
+        </button>
+        <button class="project" data-project="baraka" aria-haspopup="dialog">
+          <span class="poster"><img src="./assets/work/baraka.webp" loading="lazy" alt=""></span>
+          <span class="meta"><strong>Baraka</strong><span data-i="baraka">Выкуп и доставка из Китая</span><span class="circle"><svg class="icon"><use href="#out"/></svg></span></span>
+        </button>
+        <button class="project" data-project="tazetech" aria-haspopup="dialog">
+          <span class="poster"><img src="./assets/work/tazetech.webp" loading="lazy" alt=""></span>
+          <span class="meta"><strong>TÄZETECH</strong><span data-i="tazetech">Технологии на туркменском</span><span class="circle"><svg class="icon"><use href="#out"/></svg></span></span>
+        </button>
+      </div>
+    </section>
+    <section id="about" class="wrap chapter">
+      <div>
+        <h2 data-i="about">Обо мне</h2>
+        <p data-i="bio">Я Dowletmyrat. Люблю разбираться, как всё устроено, а потом собирать что-то своё.</p>
+        <p data-i="more">В Baraka я работаю над тем, чтобы путь от ссылки на товар до получения посылки был понятным. В SERRA могу провести вечер за настройкой света на мокром асфальте. А в TÄZETECH показываю, как технологии работают в обычной жизни.</p>
+        <a class="social" href="https://github.com/DowletmyratDurdymyradow" target="_blank" rel="noopener"><svg class="icon"><use href="#github"/></svg>GitHub<svg class="icon"><use href="#out"/></svg></a>
+      </div>
+      <canvas id="signature" aria-hidden="true"></canvas>
+    </section>
+  </main>
+  <footer class="wrap">
+    <div>© <span id="year"></span> Dowletmyrat Durdymyradow</div>
+    <a href="#home"><span data-i="top">Наверх</span><svg class="icon up"><use href="#arrow"/></svg></a>
+  </footer>
+  <dialog id="detail" aria-labelledby="project-name">
+    <div class="detail-body">
+      <button class="circle" id="dismiss" data-label="close" aria-label="Закрыть"><svg class="icon"><use href="#close"/></svg></button>
+      <div class="gallery">
+        <div id="frame"><img alt=""></div>
+        <div class="gallery-nav">
+          <span id="caption" aria-live="polite"></span>
+          <div class="arrows">
+            <button class="circle" id="previous-shot" aria-label="Назад" data-label="back"><svg class="icon back"><use href="#arrow"/></svg></button>
+            <button class="circle" id="next-shot" aria-label="Дальше" data-label="nextShot"><svg class="icon"><use href="#arrow"/></svg></button>
+          </div>
+        </div>
+      </div>
+      <div class="details">
+        <div class="eyebrow" id="category"></div>
+        <h2 id="project-name"></h2>
+        <p id="description"></p>
+        <p id="stack"></p>
+        <a class="primary" id="visit" target="_blank" rel="noopener"><span></span><svg class="icon"><use href="#out"/></svg></a>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>

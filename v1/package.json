@@ -1,0 +1,16 @@
+{
+  "name": "dowletmyrat-portfolio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "vite --host 127.0.0.1 --port 5173",
+    "dev": "npm start",
+    "build": "node scripts/build.mjs",
+    "pretest": "npm run build",
+    "test": "node scripts/test.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.59.0",
+    "vite": "^8.4.4"
+  }
+}

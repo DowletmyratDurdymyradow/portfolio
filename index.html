@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="Dowletmyrat Durdymyradow. Веб-разработка, игры и медиа. Попробуй SERRA, Baraka и TÄZETECH прямо в портфолио.">
+  <title>Dowletmyrat Durdymyradow — Creative Developer</title>
+  <link rel="icon" href="./assets/dd.svg">
+  <link rel="preload" href="./assets/cinema/visor.webp" as="image">
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./bundle.js"></script>
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M2 12h19m-8-8 8 8-8 8"/></symbol>
+    <symbol id="cross" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3v18l15-9z"/></symbol>
+    <symbol id="pause" viewBox="0 0 24 24"><path stroke-width="4" d="M7.5 4v16M16.5 4v16"/></symbol>
+    <symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.11.8-.25.8-.56v-2.16c-3.23.7-3.91-1.38-3.91-1.38-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.16.08 1.78 1.2 1.78 1.2 1.04 1.77 2.72 1.26 3.38.96.1-.75.4-1.26.73-1.55-2.58-.29-5.3-1.29-5.3-5.74 0-1.27.46-2.3 1.2-3.11-.12-.3-.52-1.48.12-3.07 0 0 .98-.31 3.2 1.19a11.1 11.1 0 0 1 5.8 0c2.21-1.5 3.2-1.19 3.2-1.19.64 1.59.24 2.77.12 3.07.75.81 1.2 1.84 1.2 3.11 0 4.47-2.72 5.44-5.31 5.73.43.36.8 1.07.8 2.15v3.2c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></symbol>
+  </svg>
+  <div id="stage" aria-hidden="true">
+    <img id="poster" alt="" fetchpriority="high" src="./assets/cinema/visor.webp">
+    <canvas id="world"></canvas><canvas id="atmosphere"></canvas>
+    <div id="studioArt">
+      <div class="rings"></div>
+      <div class="print"><canvas id="cover" width="1080" height="1920" lang="tk"></canvas></div>
+      <img alt="" id="floating">
+    </div>
+    <div class="vignette"></div>
+  </div>
+  <header class="shell">
+    <a class="brand" href="#home" aria-label="Dowletmyrat Durdymyradow"><img width="67" height="38" src="./assets/dd.svg" alt="DD"></a>
+    <nav id="menu">
+      <a href="#home" data-t="home">Главная</a>
+      <button id="projectMenu" aria-expanded="false" aria-controls="list"><span data-t="projects">Проекты</span><svg width="13" height="8" viewBox="0 0 14 8"><path d="m1 1 6 6 6-6"/></svg></button>
+      <a href="#about" data-t="about">Обо мне</a>
+    </nav>
+    <div class="links">
+      <div id="lang">
+        <button data-lang="ru" lang="ru" aria-label="Русский" title="Русский">RU</button><i aria-hidden="true">/</i>
+        <button data-lang="en" lang="en" aria-label="English" title="English">EN</button><i aria-hidden="true">/</i>
+        <button data-lang="tk" lang="tk" aria-label="Türkmençe" title="Türkmençe">TK</button>
+      </div>
+      <a class="git" href="https://github.com/DowletmyratDurdymyradow" target="_blank" rel="noopener" aria-label="GitHub"><svg><use href="#github"/></svg><span>GitHub</span><svg class="ne"><use href="#arrow"/></svg></a>
+      <button id="mobileMenu" aria-label="Меню" aria-expanded="false" aria-controls="list"><i></i><i></i></button>
+    </div>
+    <div id="list" hidden>
+      <a class="phone" href="#home" data-t="home">Главная</a>
+      <a href="#serra"><small>01</small>SERRA<img src="./assets/work/serra.webp" alt=""></a>
+      <a href="#baraka"><small>02</small>Baraka<img src="./assets/work/baraka.webp" alt=""></a>
+      <a href="#tazetech"><small>03</small>TÄZETECH<img src="./assets/work/tazetech.webp" alt=""></a>
+      <a class="phone" href="#about" data-t="about">Обо мне</a>
+    </div>
+  </header>
+  <main>
+    <section class="page intro" id="home">
+      <div class="shell">
+        <div class="kicker"><i></i><span data-t="developer">Веб-разработчик</span></div>
+        <h1><span>Dowletmyrat</span> <span>Durdymyradow<b>.</b></span></h1>
+        <p data-t="tagline">Создаю веб-сервисы и игры. Рассказываю<br>о технологиях на туркменском языке.</p>
+        <div class="ctas">
+          <a class="action" href="#serra"><span data-t="view">Смотреть проекты</span><svg class="se"><use href="#arrow"/></svg></a>
+          <button class="aux" id="reel"><span class="round"><svg><use href="#play"/></svg></span><span data-t="showreel">Шоурил</span><small>00:24</small></button>
+        </div>
+      </div>
+    </section>
+    <section class="page" id="serra">
+      <div class="shell">
+        <div class="kicker"><i></i>01 &nbsp; / &nbsp; WebGL · Three.js</div>
+        <h2>SERRA<b>.</b></h2>
+        <p data-t="ride">Вождение без финишной черты. Выбирай машину, дорогу и погоду. Или доверь руль автопилоту.</p>
+        <div class="ctas"><button class="action" id="drive"><span data-t="drive">За руль</span><svg><use href="#arrow"/></svg></button><button class="more" data-t="more">О проекте</button></div>
+      </div>
+    </section>
+    <section class="page" id="baraka">
+      <div class="shell">
+        <div class="kicker"><i></i>02 &nbsp; / &nbsp; Angular · Firebase</div>
+        <h2>Baraka<b>.</b></h2>
+        <p data-t="delivery">От ссылки на товар до посылки в руках. Сервис для покупок в Китае с доставкой в Туркменистан и Беларусь.</p>
+        <div class="ctas"><button class="action" id="route"><span data-t="route">Путь посылки</span><svg><use href="#arrow"/></svg></button><button class="more" data-t="more">О проекте</button></div>
+      </div>
+    </section>
+    <section class="page" id="tazetech">
+      <div class="shell">
+        <div class="kicker"><i></i>03 &nbsp; / &nbsp; <span data-t="video">Видео · Моушн-дизайн</span></div>
+        <h2>TÄZETECH<b>.</b></h2>
+        <p data-t="channel">Мой канал о технологиях на туркменском. Тестирую ИИ, разбираю новости и сам делаю графику для роликов.</p>
+        <div class="ctas"><button class="action" id="design"><span data-t="design">Сделать обложку</span><svg><use href="#arrow"/></svg></button><button class="more" data-t="more">О проекте</button></div>
+      </div>
+    </section>
+    <section class="page" id="about">
+      <div class="shell">
+        <div class="kicker"><i></i><span data-t="about">Обо мне</span></div>
+        <h2>Salam<b>!</b></h2>
+        <p data-t="bio">Я Dowletmyrat. В SERRA я настраиваю блики на мокром асфальте. В Baraka думаю, как уместить весь путь заказа на одном экране. А когда узнаю что-то интересное, объясняю это на туркменском в TÄZETECH.</p>
+        <div class="ctas"><a class="action" href="https://github.com/DowletmyratDurdymyradow" target="_blank" rel="noopener"><span data-t="github">Мой GitHub</span><svg class="ne"><use href="#arrow"/></svg></a><a class="more" href="#home" data-t="start">В начало</a></div>
+      </div>
+    </section>
+  </main>
+  <button id="sensor" aria-label="Разобрать шлем на частицы" data-aria="scan">
+    <span class="sensorAim"></span><span class="callout" data-t="hold">Зажми</span>
+  </button>
+  <footer class="shell">
+    <button id="sound" aria-pressed="false"><span class="waves"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span id="soundState">Звук выкл.</span></button>
+    <div id="rail">
+      <a href="#home" aria-label="Главная" data-aria="home"></a>
+      <a href="#serra" aria-label="SERRA"></a>
+      <a href="#baraka" aria-label="Baraka"></a>
+      <a href="#tazetech" aria-label="TÄZETECH"></a>
+      <a href="#about" aria-label="Обо мне" data-aria="about"></a>
+    </div>
+    <div class="pager">
+      <span class="counter"><strong id="count">01</strong> <i>/</i> 05</span>
+      <button id="prev" class="round" data-aria="back"><svg class="back"><use href="#arrow"/></svg></button>
+      <button id="next" class="round" data-aria="next"><svg><use href="#arrow"/></svg></button>
+    </div>
+  </footer>
+  <audio id="track" src="./assets/cinema/transit.mp3" preload="none" loop></audio>
+  <div id="experience" role="dialog" aria-modal="true" aria-labelledby="mode" hidden>
+    <div class="top shell"><div class="kicker" id="mode"></div><button id="reelSound" hidden></button><button class="round close" id="exit" data-aria="close"><svg><use href="#cross"/></svg></button></div>
+    <div id="cinema" hidden>
+      <div class="reel-name"></div>
+      <div class="transport shell"><button class="round" id="pauseReel" data-aria="pause"><svg><use href="#pause"/></svg></button>
+        <span id="timecode">00:00</span><input type="range" min="0" max="24" value="0" step=".01" id="scrub" data-aria="seek"><span>00:24</span>
+      </div>
+    </div>
+    <div id="highway" hidden>
+      <div id="challenge" class="mini"><span data-t="challenge">Проезжай через световые ворота</span><span id="score"></span></div>
+      <div id="drivePanel" class="shell">
+        <button class="round" id="left" data-aria="left"><svg class="back"><use href="#arrow"/></svg></button>
+        <div class="speed"><output id="km">0</output> <small data-t="speedUnit">км/ч</small></div>
+        <button class="round" id="right" data-aria="right"><svg><use href="#arrow"/></svg></button>
+      </div>
+      <div id="result" hidden><div class="kicker">SERRA</div><h3 id="total"></h3><p data-t="gates">Световых ворот пройдено</p>
+        <div class="ctas"><button id="retry" class="action" data-t="retry">Ещё раз</button><a href="https://serra-drive.epiccacao128.chatgpt.site/" class="more" data-t="full" target="_blank" rel="noopener">Полная игра</a></div>
+      </div>
+    </div>
+    <div id="logistics" class="shell workstation" hidden>
+      <div class="kicker" data-t="sim">Симуляция маршрута</div>
+      <h3 data-t="origin">Гуанчжоу</h3><div class="pathLine"><i></i></div>
+      <div class="choices"><button data-city="0" data-t="tm">Ашхабад</button><button data-city="1" data-t="by">Минск</button></div>
+      <div id="shipping" role="status"></div>
+      <button class="action" id="dispatch"></button>
+    </div>
+    <div id="editor" class="shell workstation" hidden>
+      <h3 data-t="cover">Обложка</h3>
+      <label class="mini" for="headline" data-t="title">Заголовок</label>
+      <input id="headline" maxlength="44" value="IT we AI habarlary" autocomplete="off">
+      <div id="themes"></div>
+      <div id="objects"></div>
+      <button class="action" id="download"><span data-t="save">Скачать PNG</span><svg class="down"><use href="#arrow"/></svg></button>
+    </div>
+  </div>
+  <dialog id="details" aria-labelledby="name">
+    <button id="dismiss" class="round close" data-aria="close"><svg><use href="#cross"/></svg></button>
+    <div class="case">
+      <div class="gallery"><img alt="" id="image"><div><span id="caption"></span><button class="round" id="less" data-aria="back"><svg class="back"><use href="#arrow"/></svg></button><button class="round" id="plus" data-aria="next"><svg><use href="#arrow"/></svg></button></div></div>
+      <article><div class="kicker" id="stack"></div><h3 id="name"></h3><p id="description"></p><a class="action" id="visit" target="_blank" rel="noopener"><span></span><svg class="ne"><use href="#arrow"/></svg></a></article>
+    </div>
+  </dialog>
+</body>
+</html>

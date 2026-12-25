@@ -1,0 +1,11 @@
+node_modules/
+dist/
+Portfolio.html
+checks/
+*.tmp.mjs
+.DS_Store
+studio/
+v1/node_modules/
+bundle.js
+.firebase/
+firebase-debug.log*
